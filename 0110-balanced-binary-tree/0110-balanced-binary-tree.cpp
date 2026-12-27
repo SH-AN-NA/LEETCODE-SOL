@@ -11,6 +11,33 @@
  */
 class Solution {
 public:
+
+    // O(N)
+    // Bottom up
+    
+    int dfsHeight(TreeNode* root) {
+        if(root == nullptr)
+            return 0 ;
+
+        int l = dfsHeight(root -> left) ;
+        if(l == -1) return -1 ;
+        
+        int r = dfsHeight(root -> right) ;
+        if(r == -1) return -1 ;
+
+        if(abs(l-r) > 1) return -1 ;
+
+        return max(l, r) + 1 ;
+    }
+    bool isBalanced(TreeNode* root) {
+        return dfsHeight(root) != -1 ;
+    }
+};
+
+
+/*
+class Solution {
+public:
     int depth(TreeNode* root) {
         if(root == nullptr)
             return 0 ;
@@ -29,3 +56,4 @@ public:
 
     }
 };
+*/
