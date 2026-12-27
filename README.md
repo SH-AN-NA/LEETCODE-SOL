@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -266,9 +267,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0856-score-of-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 <!---LeetCode Topics End-->
