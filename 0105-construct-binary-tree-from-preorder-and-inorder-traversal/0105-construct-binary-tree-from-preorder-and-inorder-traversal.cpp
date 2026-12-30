@@ -12,7 +12,7 @@
 class Solution {
 public:
     int ps ;
-    TreeNode* bT(vector<int>& p, vector<int>& in, int ins, int ine, map<int, int> &mp) { 
+    TreeNode* bT(vector<int>& p, vector<int>& in, int ins, int ine, unordered_map<int, int> &mp) { 
         if(ins > ine) return NULL ;
 
         TreeNode* root = new TreeNode(p[ps++]) ;
@@ -26,7 +26,7 @@ public:
         return root ;
     }
     TreeNode* buildTree(vector<int>& p, vector<int>& in) {
-        map<int, int> mp ;
+        unordered_map<int, int> mp ;
         ps = 0 ;
         for(int i = 0 ; i < in.size() ; i++) {
             mp[in[i]] = i ;
