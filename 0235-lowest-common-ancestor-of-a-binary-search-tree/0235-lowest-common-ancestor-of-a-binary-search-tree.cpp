@@ -12,8 +12,8 @@ class Solution {
 public:
     //O(N)
     TreeNode* dfs(TreeNode* root, TreeNode* p, TreeNode* q) {
-        if(root == nullptr || root == p || root == q)
-            return root ;
+        // if(root == nullptr || root == p || root == q)
+        //     return root ;
 
         // TreeNode* left = nullptr ;
         // TreeNode* right = nullptr ;
