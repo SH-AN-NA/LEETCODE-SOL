@@ -10,25 +10,15 @@
 
 class Solution {
 public:
-    //O(N)
-    TreeNode* dfs(TreeNode* root, TreeNode* p, TreeNode* q) {
-        // if(root == nullptr || root == p || root == q)
-        //     return root ;
-
-        // TreeNode* left = nullptr ;
-        // TreeNode* right = nullptr ;
-        if(root -> val > p -> val && root -> val > q -> val)
-            return dfs(root -> left, p, q) ;
-        if(root -> val < p -> val && root -> val < q -> val)
-            return dfs(root -> right, p, q) ;
-
-        // if(left != nullptr && right != nullptr)
-        //     return root ;
-
-        // return left == nullptr ? right : left ;
-        return root ;
-    }
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-        return dfs(root, p, q) ;
+        while (root) {
+            if (p->val < root->val && q->val < root->val)
+                root = root->left;
+            else if (p->val > root->val && q->val > root->val)
+                root = root->right;
+            else
+                return root;
+        }
+        return nullptr;
     }
 };
