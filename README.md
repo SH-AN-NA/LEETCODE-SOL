@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0700-search-in-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0700-search-in-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## DP on Trees
@@ -323,5 +326,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SH-AN-NA/LEETCODE-SOL/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
