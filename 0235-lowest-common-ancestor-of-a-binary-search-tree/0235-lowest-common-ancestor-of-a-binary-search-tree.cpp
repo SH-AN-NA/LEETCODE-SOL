@@ -10,12 +10,17 @@
 
 class Solution {
 public:
+    //O(N)
     TreeNode* dfs(TreeNode* root, TreeNode* p, TreeNode* q) {
         if(root == nullptr || root == p || root == q)
             return root ;
 
-        auto left = dfs(root -> left, p, q) ;
-        auto right = dfs(root -> right, p, q) ;
+        TreeNode* left = nullptr ;
+        TreeNode* right = nullptr ;
+        if(root -> val > p -> val || root -> val > q -> val)
+            left = dfs(root -> left, p, q) ;
+        if(root -> val < p -> val || root -> val < q -> val)
+        right = dfs(root -> right, p, q) ;
 
         if(left != nullptr && right != nullptr)
             return root ;
