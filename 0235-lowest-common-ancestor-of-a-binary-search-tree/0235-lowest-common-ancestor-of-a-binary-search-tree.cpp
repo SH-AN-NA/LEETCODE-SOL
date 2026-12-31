@@ -15,17 +15,18 @@ public:
         if(root == nullptr || root == p || root == q)
             return root ;
 
-        TreeNode* left = nullptr ;
-        TreeNode* right = nullptr ;
-        if(root -> val > p -> val || root -> val > q -> val)
-            left = dfs(root -> left, p, q) ;
-        if(root -> val < p -> val || root -> val < q -> val)
-        right = dfs(root -> right, p, q) ;
+        // TreeNode* left = nullptr ;
+        // TreeNode* right = nullptr ;
+        if(root -> val > p -> val && root -> val > q -> val)
+            return dfs(root -> left, p, q) ;
+        if(root -> val < p -> val && root -> val < q -> val)
+            return dfs(root -> right, p, q) ;
 
-        if(left != nullptr && right != nullptr)
-            return root ;
+        // if(left != nullptr && right != nullptr)
+        //     return root ;
 
-        return left == nullptr ? right : left ;
+        // return left == nullptr ? right : left ;
+        return root ;
     }
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
         return dfs(root, p, q) ;
